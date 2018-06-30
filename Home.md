@@ -4,7 +4,7 @@
 
 ## Building
 
-Windows and Linux binaries are included with every [release](https://github.com/keharriso/love-nuklear/releases).
+Windows and binaries are included with every [release](https://github.com/keharriso/love-nuklear/releases).
 
 The project uses CMake to build, and requires [LuaJIT](http://luajit.org/index.html) headers and libraries.
 
