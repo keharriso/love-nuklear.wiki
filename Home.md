@@ -23,7 +23,7 @@ local ui
 
 function love.load()
 	love.keyboard.setKeyRepeat(true)
-	ui = nuklear.init()
+	ui = nuklear.newUI()
 end
 
 function love.update(dt)
