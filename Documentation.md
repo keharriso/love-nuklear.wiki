@@ -163,7 +163,7 @@ Show the given window.
 Hide the given window.
 
 ### Flags
-Windows and some window-like widgets can accept a number of window flags. Here is a list of the possible flags alongside their meanings:
+Windows and some window-like widgets can accept a number of window flags. Either specify the window flags separately as function arguments or bundle them all in a single table. Here is a list of the possible flags alongside their meanings:
 
 ##### 'border'
 Draw a border around the window.
