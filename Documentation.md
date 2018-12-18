@@ -360,6 +360,7 @@ Remember to call `ui:treePop` if the item is open.
 #### ui:treePop()
 Ends a tree. Call this at the end of an open tree item.
 
+#### ui:tree('node'/'tab', title, body)
 #### ui:tree('node'/'tab', title, [image](#images), body)
 #### ui:tree('node'/'tab', title, [image](#images), 'collapsed'/'expanded', body)
 Equivalent to:
