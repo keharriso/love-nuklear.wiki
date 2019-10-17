@@ -132,6 +132,12 @@ Return the bounds of the current window's content region.
 #### focused = ui:windowHasFocus()
 Return `true` if the current window is focused, and `false` otherwise.
 
+#### sx, sy = ui:windowGetScroll()
+Get the scroll position (`sx`, `sy`) of the current window.
+
+#### ui:windowSetScroll(sx, sy)
+Set the scroll position (`sx`, `sy`) of the current window.
+
 #### collapsed = ui:windowIsCollapsed(name)
 Return `true` if the given window is collapsed, and `false` otherwise.
 
@@ -152,6 +158,8 @@ Return `true` if any window is hovered by the mouse, and `false` otherwise.
 
 #### active = ui:itemIsAnyActive()
 Return `true` if any item is active, and `false` otherwise.
+
+
 
 #### ui:windowSetBounds(name, x, y, width, height)
 Set the bounds of the given window.
@@ -346,6 +354,12 @@ body(ui)
 ui:groupEnd()
 ```
 
+#### sx, sy = ui:groupGetScroll(id)
+Get the scroll position (`sx`, `sy`) of the group with the given `id`.
+
+#### ui:groupSetScroll(id, sx, sy)
+Set the scroll position (`sx`, `sy`) of the group with the given `id`.
+
 ### Trees
 
 #### open = ui:treePush('node'/'tab', title)
@@ -415,6 +429,12 @@ if ui:popupBegin(...) then
 	ui:popupEnd()
 end
 ```
+
+#### sx, sy = ui:popupGetScroll()
+Get the scroll position (`sx`, `sy`) of the current popup.
+
+#### ui:popupSetScroll(sx, sy)
+Set the scroll position (`sx`, `sy`) of the current popup.
 
 ### Context Menus
 
