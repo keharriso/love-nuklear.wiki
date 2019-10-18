@@ -354,11 +354,11 @@ body(ui)
 ui:groupEnd()
 ```
 
-#### sx, sy = ui:groupGetScroll(id)
-Get the scroll position (`sx`, `sy`) of the group with the given `id`.
+#### sx, sy = ui:groupGetScroll(title)
+Get the scroll position (`sx`, `sy`) of the group with the given `title`.
 
-#### ui:groupSetScroll(id, sx, sy)
-Set the scroll position (`sx`, `sy`) of the group with the given `id`.
+#### ui:groupSetScroll(title, sx, sy)
+Set the scroll position (`sx`, `sy`) of the group with the given `title`.
 
 ### Trees
 
